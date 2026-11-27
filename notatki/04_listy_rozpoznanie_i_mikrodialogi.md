@@ -34,7 +34,7 @@ Mikro-dialogi służą do weryfikacji, czy grupa jest tym, za kogo się podaje. 
 ## Licznik pomyłek i przyjazd króla
 
 - Każda z poniższych sytuacji dodaje **+1 pomyłkę**:
-  - zaatakowanie lub zranienie pułapką **sojusznika** (obywatela, kupca, rycerza Araluenu),
+  - zaatakowanie lub zranienie **sojusznika** (obywatela, kupca, rycerza Araluenu),
   - **przepuszczenie wroga** (bandyty lub wrogiego żołnierza) poza kraniec drogi bez walki i bez wysłania listu do rycerzy.
 - **Próg 5 pomyłek (koniec gry)**:
-  - Po piątej pomyłce na trakt przyjeżdża **król (Duncan)** i **zabija Horace'a, Halta oraz Willa** za niedopilnowanie drogi i zdradę obowiązków.
+  - Po piątej pomyłce na trakt przyjeżdża **król (Duncan)** i **zabija Horace'a, Halta oraz Willa** za niedopilnowanie drogi i zdradę królestwa.
