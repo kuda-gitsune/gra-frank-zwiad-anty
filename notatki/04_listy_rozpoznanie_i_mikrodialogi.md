@@ -7,8 +7,8 @@
   - Lista zawiera wskazówki (liczba wozów, rodzaj towaru, barwy/godło, obecność eskorty).
   - Na liście **nigdy nie ma bandytów ani wrogich żołnierzy** — to główny punkt odniesienia przy rozpoznaniu.
 - **List do rycerzy (wezwanie posiłków)**:
-  - Gdy gracz ustali, że przejeżdżająca grupa to wrogowie, może ich zaatakować **albo wysłać gołębia z listem do rycerzy Araluenu**.
-  - *(propozycja)* Aby wysłanie listu nie zastępowało całej walki, meldunek wymaga najpierw rozpoznania grupy (np. po podejrzeniu, dialogu lub obejrzeniu ładunku) i ma limit **np. 1–2 gołębi na dzień** lub czas dolotu rycerzy przed końcem traktu.
+  - Gdy gracz ustali, że przejeżdżająca grupa to wrogowie, może ich zaatakować **albo wysłać gołębia z listem do rycerzy Araluenu** (`R`).
+  - Wysłanie listu wymaga wcześniejszego rozpoznania konkretnej grupy i ma dzienny limit (**1–2 gołębie na dzień**) oraz czas dolotu rycerzy przed końcem traktu.
 
 ## Kto pojawia się na drodze
 
@@ -30,6 +30,11 @@ Mikro-dialogi służą do weryfikacji, czy grupa jest tym, za kogo się podaje. 
 2. **Bezpośrednie po wykryciu / osiągnięciu pewności** (1–3 krótkie kwestie, zanim padnie cios lub gdy bohater ujawni się bez strzału):
    - *Rycerz Araluenu (sojusznik)*: „Stój! Kto chowa się w krzakach? Zwiadowca? Pokażcie się, jedziemy na rozkaz barona!”
    - *Wrogi zwiadowca (wróg)*: „Ktoś nas obserwuje z zarośli! Zacieśnić szyk i brać łuki — nie zostawiać świadków!”
+
+## Monety na koniec dnia
+
+- Na zakończenie dnia (po rozliczeniu wszystkich przejazdów) gracz otrzymuje **monety** za poprawnie przepuszczonych sojuszników oraz zatrzymanych walką lub zgłoszonych listem wrogów (plus ewentualna premia za dzień bez pomyłek).
+- Zgromadzone monety wydaje się w przerwach po przejazdach na **ulepszanie broni** drużyny.
 
 ## Licznik pomyłek i przyjazd króla
 
