@@ -1,6 +1,8 @@
 """Główny pakiet gry Zwiadowcy: Zasadzka na Trakcie."""
 
+from zwiadowcy.gra import uruchom_gre
+
 
 def uruchom() -> None:
-    """Punkt startowy gry (tymczasowy szkielet przed Etapem 1)."""
-    print("Zwiadowcy: środowisko gry jest gotowe.")
+    """Punkt startowy uruchamiający okno gry."""
+    uruchom_gre()
