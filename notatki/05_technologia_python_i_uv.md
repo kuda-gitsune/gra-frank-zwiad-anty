@@ -53,3 +53,5 @@ antyFrank/
 - **Praca z Git i commity**: każdy commit opatrujemy czytelną notatką po polsku:
   - **przy projektowaniu (`*.md`)**: commity tworzymy **rzadziej** (po większych paczkach zmian w dokumentacji),
   - **przy kodowaniu**: commity tworzymy **częściej** (po małych, działających zmianach, aby łatwo śledzić postęp w kodzie).
+
+- **Testowanie** - na każdym etapie pośrednim twórz grywalne demo do zatwierdzenia oraz zestaw testów potwierdzający dziłanie akutlanych mechanik(kolizje, widoczność elementów. itp)

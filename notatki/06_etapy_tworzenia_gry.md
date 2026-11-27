@@ -22,6 +22,7 @@ Podział prac na **6 małych etapów** pozwala po każdym kroku uruchomić grę 
 
 ## Parametry liczbowe do ustalenia przed startem kodu *(opcjonalnie)*
 
-1. **Dzienne użycia broni**: konkretna liczba użyć na dzień dla saksy, noża do rzucania, miecza, sztyletu i łuku.
-2. **Wartości obrażeń (HP)**: ile HP zabierają kolce, cios pięścią, sztylet, saksa, miecz i strzała z łuku.
-3. **Ekonomia monet i ulepszeń**: ile monet wpada za dzień/przejazd i ile kosztują kolejne poziomy ulepszeń broni.
+1. **Dzienne użycia broni**: konkretna liczba użyć na dzień dla saksy, noża do rzucania, miecza, sztyletu i łuku. - miecz ok. 100, saksy 250, nóż 250
+2. **Wartości obrażeń (HP)**: ile HP zabierają kolce, cios pięścią, sztylet, saksa, miecz i strzała z łuku. - na razie przyjmij zasadę że im borń można rzadziej urzyć ze wględu na dostępną ilość tym więcej bazowo HP zadaje, uwzględnij zużywalność broni , na razie losowo dobierz wartości, które poprawimy w testach
+3. **Ekonomia monet i ulepszeń**: ile monet wpada za dzień/przejazd i ile kosztują kolejne poziomy ulepszeń broni. - progresja ma stopniowo zwalniać, aby aktywizować gracza do poprawiania stylu gry i budowania "skilla"
+4. Zurzycie broni jest stopniowe/etapo co 20% zurzycia zmienia się przymiotnik np"wyszczerbiony" i spada skokowo ilość DMG
