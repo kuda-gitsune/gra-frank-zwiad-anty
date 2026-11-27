@@ -1,4 +1,4 @@
-"""Główna pętla gry, obsługa klawiatury WSAD, myszy i przełączania Shift."""
+"""Główna pętla gry i obsługa sterowania w Etapie 1."""
 
 import pygame
 
@@ -14,7 +14,7 @@ from zwiadowcy.ustawienia import (
 
 
 def odczytaj_kierunek_ruchu(klawisze: pygame.key.ScancodeWrapper) -> tuple[float, float]:
-    """Zamienia wciśnięte klawisze WSAD na kierunek ruchu w osiach X i Y."""
+    """Zamienia wciśnięte klawisze WSAD na parę wartości od -1.0 do 1.0."""
     kierunek_x = 0.0
     kierunek_y = 0.0
 
@@ -31,19 +31,20 @@ def odczytaj_kierunek_ruchu(klawisze: pygame.key.ScancodeWrapper) -> tuple[float
 
 
 def uruchom_gre() -> None:
-    """Inicjuje okno pygame-ce i uruchamia główną pętlę Etapu 1."""
+    """Uruchamia okno pygame i główną pętlę dema Etapu 1."""
     pygame.init()
     ekran = pygame.display.set_mode((SZEROKOSC_OKNA, WYSOKOSC_OKNA))
     pygame.display.set_caption(TYTUL_OKNA)
-    zegar = pygame.time.Clock()
 
+    zegar = pygame.time.Clock()
     czcionka = pygame.font.SysFont("dejavusans,segoeui,arial", 20)
     czcionka_mala = pygame.font.SysFont("dejavusans,segoeui,arial", 15)
-    swiat = utworz_swiat()
 
+    swiat = utworz_swiat()
     dziala = True
+
     while dziala:
-        # Czas klatki w sekundach (dt), ograniczony przed zbyt dużym skokiem.
+        # Czas od poprzedniej klatki w sekundach (dt), ograniczony do bezpiecznego maksimum.
         czas_klatki = zegar.tick(DOCELOWE_FPS) / 1000.0
         czas_klatki = min(czas_klatki, MAKS_CZAS_KLATKI)
 
@@ -54,14 +55,14 @@ def uruchom_gre() -> None:
                 if zdarzenie.key == pygame.K_ESCAPE:
                     dziala = False
                 elif zdarzenie.key in (pygame.K_LSHIFT, pygame.K_RSHIFT):
-                    # Przełączamy aktywną postać (Will -> Halt -> Horace).
+                    # Klawisz Shift przełącza sterowanie pomiędzy Willem, Haltem i Horacem.
                     swiat.przelacz_bohatera()
 
         klawisze = pygame.key.get_pressed()
         kierunek_x, kierunek_y = odczytaj_kierunek_ruchu(klawisze)
         mysz_x, mysz_y = pygame.mouse.get_pos()
 
-        swiat.aktualizuj(kierunek_x, kierunek_y, float(mysz_x), float(mysz_y), czas_klatki)
+        swiat.aktualizuj(kierunek_x, kierunek_y, mysz_x, mysz_y, czas_klatki)
         rysuj_gre(ekran, swiat, (mysz_x, mysz_y), czcionka, czcionka_mala)
         pygame.display.flip()
 

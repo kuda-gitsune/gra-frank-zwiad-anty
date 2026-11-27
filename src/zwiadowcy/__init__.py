@@ -4,5 +4,5 @@ from zwiadowcy.gra import uruchom_gre
 
 
 def uruchom() -> None:
-    """Punkt startowy uruchamiający okno gry."""
+    """Punkt startowy gry uruchamiany komendą `uv run zwiadowcy`."""
     uruchom_gre()

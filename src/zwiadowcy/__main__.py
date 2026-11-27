@@ -1,4 +1,4 @@
-"""Pozwala uruchomić grę poleceniem python -m zwiadowcy."""
+"""Pozwala uruchomić grę poleceniem `uv run python -m zwiadowcy`."""
 
 from zwiadowcy import uruchom
 
